@@ -1,0 +1,278 @@
+{
+  "frame_width": 256,
+  "frame_height": 256,
+  "origin": "top-left",
+  "frame_order": "left to right, top to bottom",
+  "ground_anchor": [
+    128,
+    236
+  ],
+  "sprites": {
+    "hero": {
+      "file": "hero.png",
+      "columns": 3,
+      "rows": 3,
+      "frames": [
+        "walk_1",
+        "walk_2",
+        "walk_3",
+        "walk_4",
+        "dodge_left",
+        "dodge_right",
+        "hit",
+        "fall",
+        "down"
+      ],
+      "animations": {
+        "walk": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dodge_left": [
+          4
+        ],
+        "dodge_right": [
+          5
+        ],
+        "hit": [
+          6
+        ],
+        "game_over": [
+          7,
+          8
+        ]
+      }
+    },
+    "haruka": {
+      "file": "haruka.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "walk_1",
+        "walk_2",
+        "walk_3",
+        "walk_4"
+      ],
+      "animations": {
+        "walk": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hit_reaction_sprite": "haruka_rage"
+    },
+    "duo": {
+      "file": "duo.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "walk_1",
+        "walk_2",
+        "walk_3",
+        "walk_4"
+      ],
+      "animations": {
+        "walk": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hit_reaction_sprite": "duo_rage"
+    },
+    "iwama": {
+      "file": "iwama.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "walk_1",
+        "walk_2",
+        "turn_left",
+        "turn_right"
+      ],
+      "animations": {
+        "walk": [
+          0,
+          1
+        ],
+        "turn_left": [
+          2
+        ],
+        "turn_right": [
+          3
+        ]
+      },
+      "hit_reaction_sprite": "iwama_rage"
+    },
+    "ogosho": {
+      "file": "ogosho.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "charge_1",
+        "charge_2",
+        "charge_3",
+        "charge_4"
+      ],
+      "animations": {
+        "charge": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hit_reaction_sprite": "ogosho_rage"
+    },
+    "setsuka": {
+      "file": "setsuka.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "heal_1",
+        "heal_2",
+        "heal_3",
+        "heal_4"
+      ],
+      "animations": {
+        "heal": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "ai": {
+      "file": "ai.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "shield_1",
+        "shield_2",
+        "shield_3",
+        "shield_4"
+      ],
+      "animations": {
+        "shield": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "mee": {
+      "file": "mee.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "dash_1",
+        "dash_2",
+        "dash_3",
+        "dash_4"
+      ],
+      "animations": {
+        "dash": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "facing": "right"
+    },
+    "haruka_rage": {
+      "file": "haruka_rage.png",
+      "columns": 1,
+      "rows": 1,
+      "frames": [
+        "hit_reaction"
+      ],
+      "animations": {
+        "hit_reaction": [
+          0
+        ]
+      }
+    },
+    "duo_rage": {
+      "file": "duo_rage.png",
+      "columns": 1,
+      "rows": 1,
+      "frames": [
+        "hit_reaction"
+      ],
+      "animations": {
+        "hit_reaction": [
+          0
+        ]
+      }
+    },
+    "iwama_rage": {
+      "file": "iwama_rage.png",
+      "columns": 1,
+      "rows": 1,
+      "frames": [
+        "hit_reaction"
+      ],
+      "animations": {
+        "hit_reaction": [
+          0
+        ]
+      }
+    },
+    "ogosho_rage": {
+      "file": "ogosho_rage.png",
+      "columns": 1,
+      "rows": 1,
+      "frames": [
+        "hit_reaction"
+      ],
+      "animations": {
+        "hit_reaction": [
+          0
+        ]
+      }
+    },
+    "bag": {
+      "file": "bag.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        "walk_1",
+        "walk_2",
+        "walk_3",
+        "walk_4"
+      ],
+      "animations": {
+        "walk": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hit_reaction_sprite": "bag_rage"
+    },
+    "bag_rage": {
+      "file": "bag_rage.png",
+      "columns": 2,
+      "rows": 1,
+      "frames": [
+        "angry",
+        "rage"
+      ],
+      "animations": {
+        "hit_reaction": [
+          0,
+          1
+        ]
+      }
+    }
+  }
+}
