@@ -272,18 +272,6 @@ const signTex={
   fitText(g,'よけて歩こう',128,208,206,34,'#ffffff',800)
   fitText(g,'→ 右側通行 →',128,262,206,30,'#9fe0ff',800)
  },false),
- gantry1:canvasTexture(1024,180,g=>{
-  g.fillStyle='#fff';roundRect(g,0,0,1024,180,24);g.fill()
-  g.fillStyle='#17734f';roundRect(g,10,10,1004,160,18);g.fill()
-  fitText(g,'この先　右側通行　ご協力ください',512,92,940,82,'#fff')
- },false),
- gantry2:canvasTexture(1024,180,g=>{
-  g.fillStyle='#fff';roundRect(g,0,0,1024,180,24);g.fill()
-  g.fillStyle='#1f5fbf';roundRect(g,10,10,1004,160,18);g.fill()
-  g.fillStyle='#d7322a';g.beginPath();g.arc(100,90,62,0,7);g.fill();g.fillStyle='#fff';g.fillRect(58,78,84,24)
-  g.fillStyle='#d7322a';g.beginPath();g.arc(924,90,62,0,7);g.fill();g.fillStyle='#fff';g.fillRect(882,78,84,24)
-  fitText(g,'逆走禁止　ぶつかり厳禁',512,92,700,86,'#fff')
- },false),
 }
 const metal=L('#8e9a97'), signBack=L('#c9d0cc')
 function board(tex,w,h){
@@ -307,13 +295,6 @@ function aFrame(tex){
  }
  return g
 }
-function gantry(tex){
- const g=new THREE.Group()
- for(const s of [-1,1]){const p=pole(5,.09);p.position.x=s*3.95;g.add(p)}
- const beam=new THREE.Mesh(new THREE.BoxGeometry(8.1,.16,.16),metal);beam.position.y=4.85;g.add(beam)
- const b=board(tex,5.6,.98);b.position.y=4.3;g.add(b)
- return g
-}
 // 両側の歩道ぎわに並べる（右・左で交互、種類も入れ替える）
 const sideSigns=[
  side=>poleSign(signTex.noReverse,.95,1.42),
@@ -329,10 +310,6 @@ for(let i=0;i<16;i++){
  sign.position.set(side*(isFrame?3.55:3.95),isFrame?0:.24,-1-i*6)
  sign.rotation.y=-side*(isFrame?.5:.28)
  scroller(sign,96)
-}
-for(const [i,tex] of [[0,signTex.gantry1],[1,signTex.gantry2]]){
- const gt=gantry(tex);gt.position.z=-20-i*48
- scroller(gt,96)
 }
 function scrollWorld(d){
  tileTex.offset.y=(tileTex.offset.y+d/TILE_D)%1
