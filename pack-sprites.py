@@ -6,7 +6,8 @@ import base64, json, os
 
 here = os.path.dirname(os.path.abspath(__file__))
 ids = ['hero', 'haruka', 'bag', 'duo', 'iwama', 'ogosho', 'setsuka', 'ai', 'mee',
-       'haruka_rage', 'bag_rage', 'duo_rage', 'iwama_rage', 'ogosho_rage']
+       'haruka_rage', 'bag_rage', 'duo_rage', 'iwama_rage', 'ogosho_rage',
+       'jitensha', 'ame', 'cart', 'queen', 'jitensha_rage', 'ame_rage', 'cart_rage', 'queen_rage', 'ui_icons', 'props', 'cutin', 'police', 'reaper', 'reaper_rage', 'reaper2', 'reaper2_rage', 'reaper3', 'reaper3_rage', 'ui_icons2', 'demo', 'demo_rage', 'senyo', 'senyo_rage', 'warikomi', 'warikomi_rage']
 data = {}
 for i in ids:
     with open(os.path.join(here, i + '.png'), 'rb') as f:
